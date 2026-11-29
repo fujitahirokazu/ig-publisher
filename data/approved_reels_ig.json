@@ -1567,6 +1567,18 @@
    "post_time": "19:00",
    "status": "pending",
    "source_cfg": "cfg_toshiue_enryo_v3.json"
+  },
+  {
+   "id": "2026-12-02-auto-flying",
+   "theme": "『起業の失敗大全』｜フライング（作る前に困りごとを調べないと、何度直しても外れる）",
+   "video_url": "https://raw.githubusercontent.com/fujitahirokazu/ig-publisher/main/videos/auto_20261130_flying.mp4",
+   "caption": "「まず出して、あとで直せばいい」。その速さが、いちばんの遠回りになる。\n『起業の失敗大全』は、CBインサイツの調査を引く。スタートアップの失敗要因の半分近くは「市場のニーズがなかった」だった。試して直すやり方はもう広まっているのに、なぜ外すのか。作る前に、相手の困りごとを調べていないからだ。著者はこれを「フライング」と呼ぶ。的外れな試作は、何度直しても的に近づかない。\n明日の一手：新しい企画を作る前に、使う人3人に「いま何に困っているか」を聞く。\n『起業の失敗大全』｜フライング\n型と全事例はプロフィールのリンクに。\n\n#起業の失敗大全 #新規事業 #企画 #仮説検証 #意思決定 #ビジネス書 #マネジメント",
+   "scheduled_date": "2026-12-02",
+   "post_time": "19:00",
+   "status": "pending",
+   "source_cfg": "_built_auto_20261130_flying_cfg.json (make_short --style 0)",
+   "hook_ask": false,
+   "follow_ask": false
   }
  ]
 }
