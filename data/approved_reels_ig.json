@@ -1579,6 +1579,36 @@
    "source_cfg": "_built_auto_20261130_flying_cfg.json (make_short --style 0)",
    "hook_ask": false,
    "follow_ask": false
+  },
+  {
+   "id": "2026-12-07-ronten-inu_no_michi",
+   "theme": "論点スライド『イシューからはじめよ』｜犬の道",
+   "video_url": "https://raw.githubusercontent.com/fujitahirokazu/ig-publisher/main/videos/ronten_inu_no_michi_v3.mp4",
+   "caption": "根性で育った上司は、部下にも量で頑張らせる教え方しかできない。\n問題に見える100のうち、今白黒をつけるべきはせいぜい2つか3つだ。量で全部やる「犬の道」は報われそうだが、価値は上がらず疲れるだけだ。部下に調べ物や資料作りを頼む時が、いちばん効く。\n明日の一手：調べ物を頼む時は、今白黒つけたい問いを先に書いて渡す。\n『イシューからはじめよ』｜犬の道\n型と全事例はプロフィールのリンクに。\n\n#思考法 #論点思考 #意思決定 #仕事術 #ビジネス",
+   "scheduled_date": "2026-12-07",
+   "post_time": "19:00",
+   "status": "pending",
+   "source_cfg": "cfg_inu_no_michi_v3.json"
+  },
+  {
+   "id": "2026-12-09-ronten-ippunkan_shusei",
+   "theme": "論点スライド『新1分間マネジャー』｜1分間修正",
+   "video_url": "https://raw.githubusercontent.com/fujitahirokazu/ig-publisher/main/videos/ronten_ippunkan_shusei_v3.mp4",
+   "caption": "部下のミスは、褒めてから正すより、正してから人を認める方が届く。\n最後に本人を認めると、正したのは行動だけと伝わり、身構えずに学ぶ。部下への目標が曖昧なら、ミスを正す前に上司が目標を決め直す。ミスを見つけた直後が勝負だ。評価面談まで溜めない。\n明日の一手：ミスは具体的に指摘し、数秒黙り、最後に信頼を伝える。\n『新1分間マネジャー』｜1分間修正\n型と全事例はプロフィールのリンクに。\n\n#思考法 #論点思考 #意思決定 #仕事術 #ビジネス",
+   "scheduled_date": "2026-12-09",
+   "post_time": "19:00",
+   "status": "pending",
+   "source_cfg": "cfg_ippunkan_shusei_v3.json"
+  },
+  {
+   "id": "2026-12-10-ronten-konkyo_check",
+   "theme": "論点スライド『論理的思考のコアスキル』｜根拠のチェック",
+   "video_url": "https://raw.githubusercontent.com/fujitahirokazu/ig-publisher/main/videos/ronten_konkyo_check_v3.mp4",
+   "caption": "部下の提案に違和感がある時は、結論を否定する前に根拠を確かめる。\n結論がおかしい時は、根拠か、そこから結論へのつなぎ方が誤っている。一つ一つが事実でも、集め方が偏れば、根拠は事実から離れる。部下が「アンケートでこう出ました」と持ってきた時に効く。\n明日の一手：数字の出た提案には「誰に、どう集めたか」を聞く。\n『論理的思考のコアスキル』｜根拠のチェック\n型と全事例はプロフィールのリンクに。\n\n#思考法 #論点思考 #意思決定 #仕事術 #ビジネス",
+   "scheduled_date": "2026-12-10",
+   "post_time": "19:00",
+   "status": "pending",
+   "source_cfg": "cfg_konkyo_check_v3.json"
   }
  ]
 }
