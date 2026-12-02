@@ -1609,6 +1609,18 @@
    "post_time": "19:00",
    "status": "pending",
    "source_cfg": "cfg_konkyo_check_v3.json"
+  },
+  {
+   "id": "2026-12-05-auto-pair-shihyou",
+   "theme": "『HIGH OUTPUT MANAGEMENT』｜ペアの指標（数字を1つだけ追わせると行き過ぎる。量の指標には質の指標を対にする）",
+   "video_url": "https://raw.githubusercontent.com/fujitahirokazu/ig-publisher/main/videos/auto_20261203_pair_shihyou.mp4",
+   "caption": "部下に数字を1つだけ追わせると、その数字は良くなる。困るのは良くなりすぎた時だ。\n『HIGH OUTPUT MANAGEMENT』で、インテルを率いたグローブは、指標は人の目をその数字に向けさせると書く。在庫量だけを測れば在庫は減るが、減らしすぎて品切れが起きても、その数字には映らない。だから指標は2つを対にする。処理した伝票の数と、後から見つかったエラーの数を一緒に見る。量の指標には、質の指標を添える。\n明日の一手：部下に渡している数値目標の横に、やりすぎたら悪くなる数字を1つ書き足す。\n『HIGH OUTPUT MANAGEMENT』｜ペアの指標\n型と全事例はプロフィールのリンクに。\n\n#HIGHOUTPUTMANAGEMENT #アンディグローブ #KPI #目標管理 #マネジメント #部下育成 #ビジネス書",
+   "scheduled_date": "2026-12-05",
+   "post_time": "19:00",
+   "status": "pending",
+   "source_cfg": "_built_auto_20261203_pair_shihyou_cfg.json (make_short --style 4)",
+   "hook_ask": false,
+   "follow_ask": false
   }
  ]
 }
