@@ -1674,6 +1674,18 @@
       "scheduled_date": "2027-07-20",
       "post_time": "19:00",
       "status": "pending"
+    },
+    {
+      "id": "2026-12-12-auto-tochuu-kara",
+      "theme": "『影響力の武器 実践編』｜途中から始める（残りの量が同じでも、もう途中だと思えるほうがやり切りやすい）",
+      "video_url": "https://raw.githubusercontent.com/fujitahirokazu/ig-publisher/main/videos/auto_20261210_tochuu_kara.mp4",
+      "caption": "残りの量が同じでも、「もう途中だ」と思えた人のほうが、やり切りやすい。\nある店の客300人に2種類のポイントカードを配った実験がある。どちらも、あと8個で特典が付く。8個とも空欄のカードで特典に届いた客は19%。10個のうち2個が最初から押してあるカードでは34%だった。人は、これから始めると思うより、もう始まっていると思うほうが、終わらせたい気持ちが強くなる。著者は、人に仕事を頼む時にも同じ見せ方を勧めている。\n明日の一手：部下に仕事を頼む時は、済んだことと残りを並べて書いて渡す。済んでいないことは書かない。\n『影響力の武器 実践編』｜途中から始める\n明日使える名著を紹介している。よければフォローしてほしい。\n\n#影響力の武器 #マネジメント #管理職 #部下育成 #仕事術 #名著",
+      "scheduled_date": "2026-12-12",
+      "post_time": "19:00",
+      "status": "pending",
+      "source_cfg": "_built_auto_20261210_tochuu_kara_cfg.json (make_short --style 1)",
+      "hook_ask": false,
+      "follow_ask": true
     }
   ]
 }
