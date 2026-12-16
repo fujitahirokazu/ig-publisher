@@ -1742,6 +1742,18 @@
    "post_time": "19:00",
    "status": "pending",
    "source_cfg": "cfg_kengen_jougen_v3.json"
+  },
+  {
+   "id": "2026-12-19-auto-nouryoku-home",
+   "theme": "『マインドセット』｜能力ほめ（「頭がいいね」と褒めるほど、人は難しい仕事を避けるようになる）",
+   "video_url": "https://raw.githubusercontent.com/fujitahirokazu/ig-publisher/main/videos/auto_20261217_nouryoku_home.mp4",
+   "caption": "「頭がいいね」と褒めるほど、人は難しい仕事から逃げるようになる。\n心理学者ドゥエックは、子どもにテストを解かせ、半分を「頭がいいね」、半分を「よく頑張ったね」と褒めた。次の課題を選ばせると、努力を褒められた子は約9割が難しい方を選び、能力を褒められた子は多くがやさしい方を選んだ。能力を褒められると、失敗は「頭が悪い証拠」に変わる。だから失敗しそうな仕事を避ける。\n明日の一手：部下を褒める時は、「さすが」ではなく「何をどうやったか」を1つ名指しする。\n『マインドセット』｜能力ほめ\n型と全事例はプロフィールのリンクに。\n\n#マインドセット #マネジメント #管理職 #部下育成 #名著",
+   "scheduled_date": "2026-12-19",
+   "post_time": "19:00",
+   "status": "pending",
+   "source_cfg": "_built_auto_20261217_nouryoku_home_cfg.json (make_short --style 0)",
+   "hook_ask": false,
+   "follow_ask": false
   }
  ]
 }
