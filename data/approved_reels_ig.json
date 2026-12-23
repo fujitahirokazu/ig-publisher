@@ -1808,6 +1808,18 @@
    "post_time": "19:00",
    "status": "pending",
    "source_cfg": "cfg_hyouka_kuse_v3.json"
+  },
+  {
+   "id": "2027-01-02-auto-atojie",
+   "theme": "『ファスト＆スロー』｜後知恵バイアス（結果を見てからでは、判断の良し悪しをほとんど見分けられない）",
+   "video_url": "https://raw.githubusercontent.com/fujitahirokazu/ig-publisher/main/videos/auto_20261224_atojie.mp4",
+   "caption": "結果を見てからでは、部下の判断が良かったかどうかは、ほとんど見分けられない。\n洪水に遭った市は、川の監督官を雇っておくべきだったか。学生を2組に分けて聞いた調査がある。決めた時点の情報だけを渡した組は、24%が「雇うべき」と答えた。洪水が起きたと知らせた組は、「後知恵で判断しないように」と念を押されていたのに、56%だった。結果を知ると、前から分かっていたことのように見えてしまう。\n明日の一手：部下が何かを決めたら、その日に、理由と分かっていた情報を3行で残してもらう。振り返りは、その3行を見て行う。\n『ファスト＆スロー』｜後知恵バイアス\n型と全事例はプロフィールのリンクに。\n\n#ファストアンドスロー #マネジメント #管理職 #意思決定 #名著",
+   "scheduled_date": "2027-01-02",
+   "post_time": "19:00",
+   "status": "pending",
+   "source_cfg": "_built_auto_20261224_atojie_cfg.json (make_short --style 4)",
+   "hook_ask": false,
+   "follow_ask": false
   }
  ]
 }
