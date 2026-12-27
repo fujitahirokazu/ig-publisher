@@ -1822,6 +1822,18 @@
       "source_cfg": "_built_auto_20261224_atojie_cfg.json (make_short --style 4)",
       "hook_ask": false,
       "follow_ask": false
+    },
+    {
+      "id": "2026-12-30-auto-shippairei",
+      "theme": "『影響力の武器 実践編』｜失敗例で教える（判断を教えるなら、成功例より失敗例のほうが効く）",
+      "video_url": "https://raw.githubusercontent.com/fujitahirokazu/ig-publisher/main/videos/auto_20261228_shippairei.mp4",
+      "caption": "部下に判断を教える時、成功例ばかり見せていないか？\n部下に判断を教えるなら、成功例より失敗例のほうが効く。消防士を2組に分け、片方は判断を誤った実例で、もう片方は優れた判断の実例で学んでもらった実験がある。判断力がはるかに伸びたのは、誤った実例で学んだ組だった。失敗の話は強く注意を引き、記憶にも残りやすい、というのが研究者たちの仮説だ。\n明日の一手：過去の判断ミスを1つ、名前を伏せて部下に話し、どう避けられたかを一緒に考える。\n『影響力の武器 実践編』｜失敗例で教える\n明日使える名著を紹介している。よければフォローしてほしい。\n\n#影響力の武器 #マネジメント #管理職 #部下育成 #仕事術 #名著",
+      "scheduled_date": "2026-12-30",
+      "post_time": "19:00",
+      "status": "pending",
+      "source_cfg": "_built_auto_20261228_shippairei_cfg.json (make_short --style 0)",
+      "hook_ask": true,
+      "follow_ask": true
     }
   ]
 }
