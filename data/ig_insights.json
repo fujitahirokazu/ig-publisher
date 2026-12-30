@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-29T15:00:33.429223Z",
+ "fetched_at": "2026-12-30T00:03:52.399437Z",
  "graph_version": "v25.0",
  "token_present": true,
  "count": 83,
- "media_indexed": 145,
+ "media_indexed": 146,
  "reels": [
   {
    "media_id": "18110154967953461",
@@ -113,7 +113,7 @@
    "date": "2026-07-22",
    "theme": "イシュー度（イシューからはじめよ）",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18091239017568445' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AVGU24HGsli6BqmgcJf22_G\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18091239017568445' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AWbvZcxUWwdniDLZi--9q40\"}}",
    "note": null
   },
   {
@@ -173,7 +173,7 @@
    "date": "2026-08-02",
    "theme": "論点スライド③会議",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18103507586520083' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AuXdAE8JWGvXR2APMmcLJ2k\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18103507586520083' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A4oYAcpGnn6gd4eQxzsHUY5\"}}",
    "note": null
   },
   {
@@ -199,7 +199,7 @@
    "date": "2026-08-08",
    "theme": "論点スライド⑤買い物",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18235668865315816' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"ANr8JnsZSMe88j2ELx0iWEy\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18235668865315816' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AnsqgsI5G4-HAJ489P7dbZy\"}}",
    "note": null
   },
   {
@@ -225,7 +225,7 @@
    "date": "2026-08-14",
    "theme": "論点スライド⑦ジム",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18192031528384643' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A70_swEDESAwUUWsptt1o5p\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18192031528384643' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AZ0g7BjsiDzacYk8eG8mXec\"}}",
    "note": null
   },
   {
@@ -251,7 +251,7 @@
    "date": "2026-08-20",
    "theme": "論点スライド⑨副業",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18617806930012813' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A3crFEW0Ly8hlvheDMSb690\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18617806930012813' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AUXIioY2oFLHcG7Ty1h4Wuw\"}}",
    "note": null
   },
   {
@@ -294,7 +294,7 @@
    "date": "2026-08-15",
    "theme": "論点スライド⑪撤退",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18072187172422112' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A1S3l2eFI28T9F4M_u3v7Ei\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18072187172422112' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"Aibxq6SErIO_eH1XATBYiR3\"}}",
    "note": null
   },
   {
@@ -303,7 +303,7 @@
    "date": "2026-08-26",
    "theme": "診断（良い戦略、悪い戦略）",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18387352318166833' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AsL6YxS7t_sD_m5K5P4d5y1\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18387352318166833' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AyJ1wywLCigR_0fomfFWMiS\"}}",
    "note": null
   },
   {
@@ -312,7 +312,7 @@
    "date": "2026-08-13",
    "theme": "論点スライドkuruma",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18120539119814714' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AXbvQyO8DoS4AguVgbiSily\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18120539119814714' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AjhZxJoo3uc_RmQf9BHF2wi\"}}",
    "note": null
   },
   {
@@ -321,7 +321,7 @@
    "date": "2026-08-21",
    "theme": "論点スライド⑫上申",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18122150344879046' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"ApZDpP6Exza9iwnDvNAOfmh\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18122150344879046' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AUipq-i9HGBeYg191ucRvmm\"}}",
    "note": null
   },
   {
@@ -415,7 +415,7 @@
    "date": "2026-08-04",
    "theme": "論点スライドT03歩留まり",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18065178824759981' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AVqgyrzZKRThYGoKkzHXuWW\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18065178824759981' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A6PyPmKjjGZ2qwHuio0duAu\"}}",
    "note": null
   },
   {
@@ -458,7 +458,7 @@
    "date": "2026-08-10",
    "theme": "論点スライドT06当たり",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18120116167910478' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AjSJCJ9nRMLWdS9eVDn1wex\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18120116167910478' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AG4HZGfOKOjueQOUu-mUYoB\"}}",
    "note": null
   },
   {
@@ -518,7 +518,7 @@
    "date": "2026-08-25",
    "theme": "論点スライドT08源泉",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18580601899069379' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A0RHRvlP_FXMxgxcsoKXIHR\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18580601899069379' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"ApyLYaQ5gcJTc2OS-HwEebo\"}}",
    "note": null
   },
   {
@@ -765,7 +765,7 @@
    "date": "2026-09-12",
    "theme": "名著shorts｜おとり効果",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18114853499290259' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AkB_ZdUNfG13LPi195kuVmy\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18114853499290259' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"ASrEywrUIR9TGsWJvorQdWy\"}}",
    "note": null
   },
   {
@@ -774,7 +774,7 @@
    "date": "2026-09-15",
    "theme": "測りすぎ／測定執着",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18115586251977192' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AmG2td1nAPrjok9vafXJVfL\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18115586251977192' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"ALi8Oy4O6GqAczDKUKBjDW3\"}}",
    "note": null
   },
   {
@@ -783,7 +783,7 @@
    "date": "2026-09-11",
    "theme": "論点スライドハーバード流交渉術｜BATNA",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18074980103428445' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AvddiHDMezhQvMG54tmpOH6\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18074980103428445' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A0-iVBfM3umCjryc-CPc53B\"}}",
    "note": null
   },
   {
@@ -809,7 +809,7 @@
    "date": "2026-09-15",
    "theme": "論点スライドイシューからはじめよ｜イシュー度",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18213581719358131' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AL39fEn-irkuf_g9hEhI5va\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18213581719358131' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"APZWhiKPZKEAeq-agAYtLDG\"}}",
    "note": null
   },
   {
@@ -818,7 +818,7 @@
    "date": "2026-09-16",
    "theme": "論点スライドコーポレート・ファイナンス｜資本コスト",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17885025423488191' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"ABjEzB3JaaSt2RzmtKeZ4QY\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17885025423488191' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"Axe5jkZdWgOB9y1Xliv1xiq\"}}",
    "note": null
   },
   {
@@ -1014,7 +1014,7 @@
    "date": "2026-11-04",
    "theme": "論点スライド『フィードバック入門』｜事実通知",
    "metrics": {
-    "views": 993,
+    "views": 995,
     "reach": 795,
     "likes": 2,
     "comments": 0,
@@ -1031,7 +1031,7 @@
    "date": "2026-11-07",
    "theme": "論点スライド『良い戦略、悪い戦略』｜近い目標",
    "metrics": {
-    "views": 171,
+    "views": 173,
     "reach": 133,
     "likes": 0,
     "comments": 0,
@@ -1048,7 +1048,7 @@
    "date": "2026-11-11",
    "theme": "論点スライド『HIGH OUTPUT MANAGEMENT』｜仕事の中断",
    "metrics": {
-    "views": 223,
+    "views": 224,
     "reach": 196,
     "likes": 0,
     "comments": 0,
@@ -1065,7 +1065,7 @@
    "date": "2026-11-14",
    "theme": "論点スライド『成功しなきゃ、おかしい』｜決めさせる",
    "metrics": {
-    "views": 186,
+    "views": 189,
     "reach": 156,
     "likes": 1,
     "comments": 0,
@@ -1082,7 +1082,7 @@
    "date": "2026-11-18",
    "theme": "論点スライド『世界標準の経営理論』｜交換関係",
    "metrics": {
-    "views": 253,
+    "views": 257,
     "reach": 215,
     "likes": 1,
     "comments": 0,
@@ -1099,7 +1099,7 @@
    "date": "2026-11-21",
    "theme": "論点スライド『成功しなきゃ、おかしい』｜得意な仕事",
    "metrics": {
-    "views": 259,
+    "views": 262,
     "reach": 220,
     "likes": 0,
     "comments": 0,
@@ -1116,7 +1116,7 @@
    "date": "2026-11-28",
    "theme": "論点スライド『影響力の武器 実践編』｜悪魔の代弁者",
    "metrics": {
-    "views": 149,
+    "views": 150,
     "reach": 124,
     "likes": 0,
     "comments": 0,
@@ -1133,7 +1133,7 @@
    "date": "2026-12-05",
    "theme": "論点スライド『とにかく仕組み化』｜説教",
    "metrics": {
-    "views": 286,
+    "views": 287,
     "reach": 222,
     "likes": 0,
     "comments": 0,
@@ -1150,7 +1150,7 @@
    "date": "2026-12-09",
    "theme": "論点スライド『グロービスMBAミドルマネジメント』｜対比誤差",
    "metrics": {
-    "views": 166,
+    "views": 167,
     "reach": 145,
     "likes": 1,
     "comments": 0,
@@ -1167,7 +1167,7 @@
    "date": "2026-12-12",
    "theme": "論点スライド『経営者になるためのノート』｜もの分かり",
    "metrics": {
-    "views": 161,
+    "views": 162,
     "reach": 137,
     "likes": 0,
     "comments": 0,
@@ -1184,7 +1184,7 @@
    "date": "2026-12-16",
    "theme": "論点スライド『心理学的経営』｜フィードバック",
    "metrics": {
-    "views": 130,
+    "views": 133,
     "reach": 117,
     "likes": 0,
     "comments": 0,
@@ -1201,8 +1201,8 @@
    "date": "2026-12-19",
    "theme": "論点スライド『失敗の科学』｜事前検死",
    "metrics": {
-    "views": 129,
-    "reach": 114,
+    "views": 130,
+    "reach": 115,
     "likes": 0,
     "comments": 0,
     "saved": 0,
@@ -1218,7 +1218,7 @@
    "date": "2026-12-23",
    "theme": "論点スライド『HIGH OUTPUT MANAGEMENT』｜1on1",
    "metrics": {
-    "views": 180,
+    "views": 181,
     "reach": 157,
     "likes": 0,
     "comments": 0,
@@ -1235,8 +1235,8 @@
    "date": "2026-12-26",
    "theme": "論点スライド『THE MODEL』｜次の一歩",
    "metrics": {
-    "views": 90,
-    "reach": 79,
+    "views": 91,
+    "reach": 80,
     "likes": 0,
     "comments": 0,
     "saved": 0,
@@ -1252,8 +1252,8 @@
    "date": "2026-12-28",
    "theme": "物語ショート『グロービスMBAミドルマネジメント』｜対比誤差",
    "metrics": {
-    "views": 1746,
-    "reach": 1476,
+    "views": 1748,
+    "reach": 1477,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1269,13 +1269,13 @@
    "date": "2026-12-29",
    "theme": "物語リール『HIGH OUTPUT MANAGEMENT』｜細かい課長（平らな絵・画面から予約）",
    "metrics": {
-    "views": 171,
-    "reach": 138,
-    "likes": 1,
+    "views": 443,
+    "reach": 386,
+    "likes": 2,
     "comments": 0,
-    "saved": 0,
+    "saved": 1,
     "shares": 1,
-    "total_interactions": 2
+    "total_interactions": 4
    },
    "error": null,
    "note": "media_id を caption一致 で引き直した"
