@@ -1889,6 +1889,18 @@
       "status": "posted",
       "media_id": "0",
       "posted_at": "2026-12-30T21:00:12+09:00"
+    },
+    {
+      "id": "2027-01-02-auto-riyuu-hitotsu",
+      "theme": "『組織変革の教科書』｜理由は1つ（頼む理由を2つ並べると、応じる人が約半分に減った）",
+      "video_url": "https://raw.githubusercontent.com/fujitahirokazu/ig-publisher/main/videos/auto_20261231_riyuu_hitotsu.mp4",
+      "caption": "頼む理由を2つ並べたら、応じる人が約半分に減った。\n大学が卒業生に送った、寄付のお願いメールの実験がある。「寄付した人は、いい気分になった」と「学生や教職員の生活が良くなる」。どちらか1つだけ書いたメールでは、約6.5%が寄付した。2つとも書いたメールでは、3%前後だった。理由が2つ並ぶと、操られているように感じるのではないか、と研究者は説明している。\n明日の一手：部下に仕事を頼む時は、「君のためにもなる」を足さず、本当の理由を1つだけ伝える。\n※寄付の実験なので、職場への当てはめはこの投稿の考え。\n『組織変革の教科書』｜理由は1つ\n型と全事例はプロフィールのリンクに。\n\n#組織変革の教科書 #マネジメント #管理職 #部下育成 #仕事術 #名著",
+      "scheduled_date": "2027-01-02",
+      "post_time": "19:00",
+      "status": "pending",
+      "source_cfg": "_built_auto_20261231_riyuu_hitotsu_cfg.json (make_short --style 1)",
+      "hook_ask": false,
+      "follow_ask": false
     }
   ]
 }
