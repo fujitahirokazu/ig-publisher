@@ -19,6 +19,10 @@ APPROVED = "data/approved_reels_ig.json"
 OUT = "data/ig_insights.json"
 FIXES = "data/ig_media_id_fixes.json"
 METRICS = ["views", "reach", "likes", "comments", "saved", "shares", "total_interactions"]
+# 2026-12-29 追加：最初の3秒で飛ばされた割合と、平均で見られた時間（新しい順に EXTRA_N 本だけ）。
+#   1本ごとに見せ方の良し悪しを比べるため。取れないときも、上の METRICS の結果はそのまま残る。
+EXTRA = ["reels_skip_rate", "ig_reels_avg_watch_time", "ig_reels_video_view_total_time", "reposts"]
+EXTRA_N = 60
 
 
 def scrub(s):
@@ -95,6 +99,33 @@ def fetch(mid):
     return res, (None if res else err)
 
 
+def value_of(it):
+    if it.get("values"):
+        return it["values"][0].get("value")
+    return (it.get("total_value") or {}).get("value")
+
+
+def fetch_extra(mid):
+    """EXTRA をまとめて1回。だめなら1つずつ。値と、取れなかった理由を返す。"""
+    res, errs = {}, {}
+    try:
+        for it in api_insights(mid, EXTRA).get("data", []):
+            res[it["name"]] = value_of(it)
+        if res:
+            return res, None
+    except Exception:
+        pass
+    for m in EXTRA:
+        try:
+            for it in api_insights(mid, [m]).get("data", []):
+                res[it["name"]] = value_of(it)
+        except urllib.error.HTTPError as e:
+            errs[m] = scrub(e.read().decode("utf-8", "ignore"))[:160]
+        except Exception as e:
+            errs[m] = scrub(str(e))[:160]
+    return res, (errs or None)
+
+
 def main():
     approved = json.load(open(APPROVED, encoding="utf-8"))
     reels = [r for r in approved.get("reels", []) if r.get("status") == "posted" and r.get("media_id")]
@@ -122,6 +153,11 @@ def main():
         out["reels"].append({"media_id": mid, "media_id_original": r["media_id"],
                              "date": (r.get("posted_at") or r.get("scheduled_date") or "")[:10],
                              "theme": r.get("theme"), "metrics": m, "error": err, "note": note})
+
+    if TOKEN:                                        # 飛ばされた割合・平均で見られた時間（2026-12-29 追加）
+        for x in sorted(out["reels"], key=lambda x: x["date"], reverse=True)[:EXTRA_N]:
+            if x["metrics"]:
+                x["retention"], x["retention_error"] = fetch_extra(x["media_id"])
 
     os.makedirs("data", exist_ok=True)
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
