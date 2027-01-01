@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-31T23:58:13.695884Z",
+ "fetched_at": "2027-01-01T04:39:42.015323Z",
  "graph_version": "v25.0",
  "token_present": true,
  "count": 88,
- "media_indexed": 152,
+ "media_indexed": 153,
  "reels": [
   {
    "media_id": "18110154967953461",
@@ -113,7 +113,7 @@
    "date": "2026-07-22",
    "theme": "イシュー度（イシューからはじめよ）",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18091239017568445' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"APJEyb0KorznAdfdQMezZH1\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18091239017568445' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AwsRdF7hnc2s1_0ZdpoVRhu\"}}",
    "note": null
   },
   {
@@ -173,7 +173,7 @@
    "date": "2026-08-02",
    "theme": "論点スライド③会議",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18103507586520083' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AaiH9h_XZ6K0BKpBfvdUFS2\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18103507586520083' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"As0o1ytbunPAVrGdqW66PLm\"}}",
    "note": null
   },
   {
@@ -199,7 +199,7 @@
    "date": "2026-08-08",
    "theme": "論点スライド⑤買い物",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18235668865315816' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"Aa7OhFZZGUsFj76Nl5Mm4_P\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18235668865315816' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A6k8J4a2QKzvKJs6XZLouR3\"}}",
    "note": null
   },
   {
@@ -225,7 +225,7 @@
    "date": "2026-08-14",
    "theme": "論点スライド⑦ジム",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18192031528384643' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"Au5_kwkwHBsBiZRys7th1GQ\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18192031528384643' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"APUjkMgygw8rguptB-YUtId\"}}",
    "note": null
   },
   {
@@ -251,7 +251,7 @@
    "date": "2026-08-20",
    "theme": "論点スライド⑨副業",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18617806930012813' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AlcYjiA9YpMjnI279ChAADG\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18617806930012813' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"Arx4vhlVjjQP2qQWuLyIWFT\"}}",
    "note": null
   },
   {
@@ -269,7 +269,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 66.9,
+    "ig_reels_avg_watch_time": 4755,
+    "ig_reels_video_view_total_time": 670510
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18173908045435295",
@@ -286,7 +294,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 91.8,
+    "ig_reels_avg_watch_time": 1899,
+    "ig_reels_video_view_total_time": 98765
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18072187172422112",
@@ -294,7 +310,7 @@
    "date": "2026-08-15",
    "theme": "論点スライド⑪撤退",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18072187172422112' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AH74aaUnnTsyP61GIivCbZn\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18072187172422112' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AcON8VNQdU0i-L5fYEoIBp3\"}}",
    "note": null
   },
   {
@@ -303,7 +319,7 @@
    "date": "2026-08-26",
    "theme": "診断（良い戦略、悪い戦略）",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18387352318166833' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AKeIe0aZAm0e0af1Uzg8cGE\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18387352318166833' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AkzKrq9gq4eFP0ymVzXb4hI\"}}",
    "note": null
   },
   {
@@ -312,7 +328,7 @@
    "date": "2026-08-13",
    "theme": "論点スライドkuruma",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18120539119814714' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"At8M2xWfzoD1P7dvYGMbwBo\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18120539119814714' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AjGAxrurENRHbwXI5pmEPVR\"}}",
    "note": null
   },
   {
@@ -321,7 +337,7 @@
    "date": "2026-08-21",
    "theme": "論点スライド⑫上申",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18122150344879046' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A65Qf7WAaR_LdFeWOzIT_x0\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18122150344879046' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"Ami1MpAkoC7OupJ4aL-0dy3\"}}",
    "note": null
   },
   {
@@ -373,7 +389,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 85.2,
+    "ig_reels_avg_watch_time": 2192,
+    "ig_reels_video_view_total_time": 184198
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18176630467438208",
@@ -390,7 +414,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 80.8,
+    "ig_reels_avg_watch_time": 3641,
+    "ig_reels_video_view_total_time": 615400
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18432857419133056",
@@ -415,7 +447,7 @@
    "date": "2026-08-04",
    "theme": "論点スライドT03歩留まり",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18065178824759981' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"Azv86Uvy83p1CnkZk7RCRt6\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18065178824759981' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"Azizft4Dd15kb-5ykAXEEpl\"}}",
    "note": null
   },
   {
@@ -458,7 +490,7 @@
    "date": "2026-08-10",
    "theme": "論点スライドT06当たり",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18120116167910478' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"APwGLNS7stXbWXOlrqmpU9K\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18120116167910478' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A9lInktLPj1z6xUEC9HvCHr\"}}",
    "note": null
   },
   {
@@ -518,7 +550,7 @@
    "date": "2026-08-25",
    "theme": "論点スライドT08源泉",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18580601899069379' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"ArD8lzS5T-CpAY-tWSxFXPD\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18580601899069379' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AuM3SYBsWxrmKI3okMEceLt\"}}",
    "note": null
   },
   {
@@ -536,7 +568,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 67.5,
+    "ig_reels_avg_watch_time": 5482,
+    "ig_reels_video_view_total_time": 838852
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18072741446441949",
@@ -553,7 +593,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 74.2,
+    "ig_reels_avg_watch_time": 2497,
+    "ig_reels_video_view_total_time": 167310
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "17910542352462600",
@@ -570,7 +618,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 84.2,
+    "ig_reels_avg_watch_time": 2905,
+    "ig_reels_video_view_total_time": 389309
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18144155656561902",
@@ -587,7 +643,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 80,
+    "ig_reels_avg_watch_time": 3007,
+    "ig_reels_video_view_total_time": 123287
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18440541994120183",
@@ -604,7 +668,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 76.2,
+    "ig_reels_avg_watch_time": 2986,
+    "ig_reels_video_view_total_time": 134370
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18070132466549622",
@@ -621,7 +693,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 77.8,
+    "ig_reels_avg_watch_time": 3123,
+    "ig_reels_video_view_total_time": 115581
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "17883511059491918",
@@ -638,7 +718,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 66,
+    "ig_reels_avg_watch_time": 5581,
+    "ig_reels_video_view_total_time": 535795
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18118620769905543",
@@ -655,7 +743,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 51,
+    "ig_reels_avg_watch_time": 5116,
+    "ig_reels_video_view_total_time": 266074
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "17979893556073498",
@@ -672,7 +768,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 91.7,
+    "ig_reels_avg_watch_time": 2291,
+    "ig_reels_video_view_total_time": 224529
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18440541994120183",
@@ -689,7 +793,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": "media_id を 投稿日一致 で引き直した"
+   "note": "media_id を 投稿日一致 で引き直した",
+   "retention": {
+    "reels_skip_rate": 76.2,
+    "ig_reels_avg_watch_time": 2986,
+    "ig_reels_video_view_total_time": 134370
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18102333923251413",
@@ -706,7 +818,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 75.5,
+    "ig_reels_avg_watch_time": 5040,
+    "ig_reels_video_view_total_time": 257063
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18625174585048995",
@@ -723,7 +843,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 67.8,
+    "ig_reels_avg_watch_time": 5816,
+    "ig_reels_video_view_total_time": 732890
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18111878696088871",
@@ -740,7 +868,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": "media_id を 投稿日一致 で引き直した"
+   "note": "media_id を 投稿日一致 で引き直した",
+   "retention": {
+    "reels_skip_rate": 68.2,
+    "ig_reels_avg_watch_time": 3879,
+    "ig_reels_video_view_total_time": 93108
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18111878696088871",
@@ -757,7 +893,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 68.2,
+    "ig_reels_avg_watch_time": 3879,
+    "ig_reels_video_view_total_time": 93108
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18114853499290259",
@@ -765,7 +909,7 @@
    "date": "2026-09-12",
    "theme": "名著shorts｜おとり効果",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18114853499290259' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"APHGOPxKEBAhzYdRvYJrUY8\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18114853499290259' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AZbQG0dE8InrcgsZ0DjGhbX\"}}",
    "note": null
   },
   {
@@ -774,7 +918,7 @@
    "date": "2026-09-15",
    "theme": "測りすぎ／測定執着",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18115586251977192' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AfL3hRbOJtOtw2hl9auGmpD\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18115586251977192' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AWNb2GA0666Vy58ROC9egeO\"}}",
    "note": null
   },
   {
@@ -783,7 +927,7 @@
    "date": "2026-09-11",
    "theme": "論点スライドハーバード流交渉術｜BATNA",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18074980103428445' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A_DORosTYsTSJt0C8p12GZC\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18074980103428445' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AROOxUxHTWAZLfuM-TMcb-0\"}}",
    "note": null
   },
   {
@@ -801,7 +945,15 @@
     "total_interactions": 1
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 85.7,
+    "ig_reels_avg_watch_time": 3815,
+    "ig_reels_video_view_total_time": 186955
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18213581719358131",
@@ -809,7 +961,7 @@
    "date": "2026-09-15",
    "theme": "論点スライドイシューからはじめよ｜イシュー度",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18213581719358131' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"Afpm8h5NXIVmXltk-vquDgF\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18213581719358131' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AGuCQyidGdKFywDP0seO74S\"}}",
    "note": null
   },
   {
@@ -818,7 +970,7 @@
    "date": "2026-09-16",
    "theme": "論点スライドコーポレート・ファイナンス｜資本コスト",
    "metrics": {},
-   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17885025423488191' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AgGYjkfB1l2SQUo3ASqPlMx\"}}",
+   "error": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17885025423488191' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AMSBirT3Zyk8I-2S1Hu-4-m\"}}",
    "note": null
   },
   {
@@ -836,7 +988,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 84.6,
+    "ig_reels_avg_watch_time": 4173,
+    "ig_reels_video_view_total_time": 350533
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "17906790828327778",
@@ -853,7 +1013,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 83.9,
+    "ig_reels_avg_watch_time": 3259,
+    "ig_reels_video_view_total_time": 309633
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18114786419609892",
@@ -870,7 +1038,15 @@
     "total_interactions": 2
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 58.6,
+    "ig_reels_avg_watch_time": 7945,
+    "ig_reels_video_view_total_time": 4393710
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18134708074646399",
@@ -887,7 +1063,15 @@
     "total_interactions": 1
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 72.7,
+    "ig_reels_avg_watch_time": 5221,
+    "ig_reels_video_view_total_time": 992115
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "17896760373412866",
@@ -904,7 +1088,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 74,
+    "ig_reels_avg_watch_time": 5816,
+    "ig_reels_video_view_total_time": 1012138
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18075770054746363",
@@ -921,7 +1113,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 71.5,
+    "ig_reels_avg_watch_time": 5552,
+    "ig_reels_video_view_total_time": 1021678
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18635397637001694",
@@ -938,7 +1138,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 67.1,
+    "ig_reels_avg_watch_time": 6402,
+    "ig_reels_video_view_total_time": 1088490
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18121904857820582",
@@ -955,7 +1163,15 @@
     "total_interactions": 6
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 46.8,
+    "ig_reels_avg_watch_time": 9802,
+    "ig_reels_video_view_total_time": 13007770
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18635664244054704",
@@ -972,7 +1188,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 67.5,
+    "ig_reels_avg_watch_time": 5917,
+    "ig_reels_video_view_total_time": 1088878
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "17944325226094106",
@@ -989,7 +1213,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 56.7,
+    "ig_reels_avg_watch_time": 7127,
+    "ig_reels_video_view_total_time": 2366211
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18003357872804220",
@@ -1006,7 +1238,15 @@
     "total_interactions": 3
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 76.4,
+    "ig_reels_avg_watch_time": 4206,
+    "ig_reels_video_view_total_time": 938128
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18131499730700018",
@@ -1023,7 +1263,15 @@
     "total_interactions": 6
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 51.1,
+    "ig_reels_avg_watch_time": 8554,
+    "ig_reels_video_view_total_time": 7074409
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "17875007595639999",
@@ -1040,7 +1288,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 58.3,
+    "ig_reels_avg_watch_time": 6544,
+    "ig_reels_video_view_total_time": 1066814
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18079876463444505",
@@ -1057,7 +1313,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 61.3,
+    "ig_reels_avg_watch_time": 21308,
+    "ig_reels_video_view_total_time": 4645154
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18196648447397428",
@@ -1074,7 +1338,15 @@
     "total_interactions": 1
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 62.7,
+    "ig_reels_avg_watch_time": 88670,
+    "ig_reels_video_view_total_time": 16847393
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18138663578501702",
@@ -1091,7 +1363,15 @@
     "total_interactions": 1
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 70.2,
+    "ig_reels_avg_watch_time": 7030,
+    "ig_reels_video_view_total_time": 1687356
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18646627972043071",
@@ -1108,7 +1388,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 47.1,
+    "ig_reels_avg_watch_time": 8716,
+    "ig_reels_video_view_total_time": 2152967
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18036475382914287",
@@ -1125,7 +1413,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 53.5,
+    "ig_reels_avg_watch_time": 9209,
+    "ig_reels_video_view_total_time": 1362967
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "17924999577461340",
@@ -1142,7 +1438,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 55.1,
+    "ig_reels_avg_watch_time": 9655,
+    "ig_reels_video_view_total_time": 2375166
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18121848155023006",
@@ -1159,7 +1463,15 @@
     "total_interactions": 2
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 54.1,
+    "ig_reels_avg_watch_time": 8007,
+    "ig_reels_video_view_total_time": 1297233
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "17874159585680421",
@@ -1176,7 +1488,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 64.5,
+    "ig_reels_avg_watch_time": 6234,
+    "ig_reels_video_view_total_time": 966333
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18057957983814876",
@@ -1193,7 +1513,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 75.2,
+    "ig_reels_avg_watch_time": 4372,
+    "ig_reels_video_view_total_time": 564088
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18151872352583114",
@@ -1210,7 +1538,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 68.4,
+    "ig_reels_avg_watch_time": 4301,
+    "ig_reels_video_view_total_time": 542042
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18133102753876407",
@@ -1227,7 +1563,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 58.5,
+    "ig_reels_avg_watch_time": 5716,
+    "ig_reels_video_view_total_time": 960352
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18151151383589781",
@@ -1235,8 +1579,8 @@
    "date": "2026-12-26",
    "theme": "論点スライド『THE MODEL』｜次の一歩",
    "metrics": {
-    "views": 94,
-    "reach": 83,
+    "views": 96,
+    "reach": 84,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -1244,7 +1588,15 @@
     "total_interactions": 1
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 68.7,
+    "ig_reels_avg_watch_time": 4902,
+    "ig_reels_video_view_total_time": 436278
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18101016161170501",
@@ -1261,7 +1613,15 @@
     "total_interactions": 2
    },
    "error": null,
-   "note": null
+   "note": null,
+   "retention": {
+    "reels_skip_rate": 47,
+    "ig_reels_avg_watch_time": 19325,
+    "ig_reels_video_view_total_time": 28852765
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18119394385871700",
@@ -1278,7 +1638,15 @@
     "total_interactions": 10
    },
    "error": null,
-   "note": "media_id を caption一致 で引き直した"
+   "note": "media_id を caption一致 で引き直した",
+   "retention": {
+    "reels_skip_rate": 52,
+    "ig_reels_avg_watch_time": 11577,
+    "ig_reels_video_view_total_time": 9968532
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18139506322687997",
@@ -1295,7 +1663,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": "media_id を caption一致 で引き直した"
+   "note": "media_id を caption一致 で引き直した",
+   "retention": {
+    "reels_skip_rate": 63.7,
+    "ig_reels_avg_watch_time": 10375,
+    "ig_reels_video_view_total_time": 1317686
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18048381374636071",
@@ -1312,7 +1688,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": "media_id を caption一致 で引き直した"
+   "note": "media_id を caption一致 で引き直した",
+   "retention": {
+    "reels_skip_rate": 66.4,
+    "ig_reels_avg_watch_time": 8550,
+    "ig_reels_video_view_total_time": 1094502
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "17920341852485098",
@@ -1329,7 +1713,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": "media_id を caption一致 で引き直した"
+   "note": "media_id を caption一致 で引き直した",
+   "retention": {
+    "reels_skip_rate": 65.3,
+    "ig_reels_avg_watch_time": 7599,
+    "ig_reels_video_view_total_time": 972696
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "17955549339084391",
@@ -1346,7 +1738,15 @@
     "total_interactions": 1
    },
    "error": null,
-   "note": "media_id を caption一致 で引き直した"
+   "note": "media_id を caption一致 で引き直した",
+   "retention": {
+    "reels_skip_rate": 49.5,
+    "ig_reels_avg_watch_time": 12433,
+    "ig_reels_video_view_total_time": 3543642
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   },
   {
    "media_id": "18136903045753238",
@@ -1354,8 +1754,8 @@
    "date": "2026-12-31",
    "theme": "物語リール『グロービスMBAミドルマネジメント』｜みんな3点でいいよね（漫画の絵・画面から予約）",
    "metrics": {
-    "views": 154,
-    "reach": 140,
+    "views": 159,
+    "reach": 144,
     "likes": 0,
     "comments": 0,
     "saved": 0,
@@ -1363,7 +1763,15 @@
     "total_interactions": 0
    },
    "error": null,
-   "note": "media_id を caption一致 で引き直した"
+   "note": "media_id を caption一致 で引き直した",
+   "retention": {
+    "reels_skip_rate": 52.4,
+    "ig_reels_avg_watch_time": 10994,
+    "ig_reels_video_view_total_time": 1605195
+   },
+   "retention_error": {
+    "reposts": "{\"error\":{\"message\":\"Instagram Insights Media API endpoint does not support the metrics: reposts. Please refer to https:\\/\\/developers.facebook.com\\/docs\\/insta"
+   }
   }
  ]
 }
